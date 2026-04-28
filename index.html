@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GODFREY| Graphic Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #0f0f0f; color: #fff; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #111;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 { color: #00bcd4; }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover { color: #00bcd4; }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 { font-size: 3rem; }
+    .hero p { margin: 20px 0; font-size: 1.2rem; color: #aaa; }
+
+    .btn {
+      padding: 12px 25px;
+      background: #00bcd4;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section { padding: 60px 50px; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+      color: #ccc;
+    }
+
+    .services, .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact input, .contact textarea {
+      margin: 10px 0;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      padding: 12px;
+      background: #00bcd4;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Teesso Studio</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Creative Graphic Designer</h2>
+  <p>I design modern, clean and visually stunning graphics that elevate brands.</p>
+  <a href="#portfolio" class="btn">View My Work</a>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a passionate graphic designer specializing in branding, social media design, and UI/UX. 
+    I create visually appealing designs that communicate ideas effectively and help businesses grow.
+  </p>
+</section>
+
+<section id="services">
+  <h2 class="section-title">Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Brand Identity</h3>
+      <p>Logos, brand guidelines, and visual identity systems.</p>
+    </div>
+    <div class="card">
+      <h3>Social Media Design</h3>
+      <p>Creative posts and ads for Instagram, Facebook, and more.</p>
+    </div>
+    <div class="card">
+      <h3>Web Design</h3>
+      <p>Modern UI/UX designs for websites and landing pages.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2 class="section-title">Portfolio</h2>
+  <div class="portfolio">
+    <div class="card"><img src="images/design1.jpg" alt="Design 1"><p>Brand Design</p></div>
+    <div class="card"><img src="images/design2.jpg" alt="Design 2"><p>Social Media Post</p></div>
+    <div class="card"><img src="images/design3.jpg" alt="Design 3"><p>Website UI</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Godfrey Alao" required>
+    <input type="email" placeholder="godfreyalao@gmail.com" required>
+    <textarea rows="5" placeholder="Your message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Flexysavvy Studio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
